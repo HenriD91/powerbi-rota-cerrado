@@ -1,0 +1,6 @@
+TransportadoraID;Transportadora;Modal;InicioContrato
+T1;VelozNorte;Rodoviário;01/11/2024
+T2;Expresso Planalto;Rodoviário;10/01/2020
+T3;LogSul Cargas;Rodoviário;05/06/2019
+T4;Cerrado Cargo;Rodoviário/Fluvial;15/03/2021
+T5;RápidoBR;Aéreo/Rodoviário;20/07/2022
